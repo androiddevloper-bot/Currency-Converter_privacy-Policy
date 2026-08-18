@@ -1,51 +1,56 @@
-# Privacy Policy
-**Currency Converter**
+Privacy Policy
+Currency Converter
 Last updated: August 2026
 
-## Introduction
-This Privacy Policy describes how the Currency Converter app ("the App") handles user information. Your privacy is important to us, and we are committed to being transparent about it.
+1. Introduction
+This Privacy Policy describes how Currency Converter ("the App") handles user information. Your privacy is important to us, and we are committed to transparency regarding data collection and usage practices.
 
-## Information Collection and Use
-The App itself does not require registration, does not ask you for personal information, and does not access your contacts, messages, photos, media, files, or location.
+2. Information Collection and Use
+The App does not require user registration, does not collect personal information, and does not request access to your device's contacts, messages, photos, files, or precise GPS location.
 
-The App uses an internet connection for two purposes:
-1. To fetch up-to-date currency exchange rates from a public exchange-rate API.
-2. To display advertisements via Google AdMob (see below).
+The App utilizes an internet connection for two specific purposes:
+1. Fetching up-to-date currency exchange rates from a public exchange-rate API.
+2. Displaying advertisements via Google AdMob.
 
-## Advertising (Google AdMob)
-This App displays ads served by **Google AdMob**. To do this, AdMob and Google may collect and use the following, in accordance with their own privacy policies:
+3. Advertising (Google AdMob) & Device Identifiers
+This App displays ads served by Google AdMob. AdMob and its partners may collect and process device data in accordance with Google's Privacy Policy:
 
-- The Android **Advertising ID** (a resettable, non-permanent device identifier)
-- General device information (device model, OS version, language, screen size)
-- IP address and approximate location derived from it
-- Ad interaction data (impressions, clicks) for ad performance measurement
+• Android Advertising ID (AD_ID): A resettable, non-permanent device identifier used for frequency capping and ad personalization.
+• Device Information: Device model, operating system version, system language, and screen size.
+• IP Address & General Location: Used to infer country/city-level general location for ad relevance.
+• Performance Data: Ad impressions and click interactions.
 
-This data is collected by Google/AdMob for the purpose of **serving and measuring advertisements**, and is not accessed, stored, or used by the App developer for any other purpose. The App does not build user profiles and does not link this data to any personal identity, since the App itself collects no personal information.
+This data is collected directly by Google/AdMob. The developer does not store, access, or attempt to link Advertising IDs to any personal identity.
 
-You can limit ad personalization at any time via your device settings: **Settings → Google → Ads → Opt out of Ads Personalization** (or "Delete advertising ID" on newer Android versions).
+Opt-Out Instructions:
+You can manage or limit ad personalization at any time through your device settings:
+• Android Settings → Google → Ads → "Delete advertising ID" or "Opt out of Ads Personalization".
 
-For more detail on how Google collects and processes data through AdMob, see Google's [Privacy & Terms](https://policies.google.com/privacy) and [How Google uses data when you use our partners' sites or apps](https://policies.google.com/technologies/partner-sites).
+For details on Google's privacy practices, visit Google's Privacy & Terms:
+https://policies.google.com/technologies/partner-sites
 
-## In-App Updates
-The App uses the Google Play In-App Update API to check whether a newer version is available and prompt you to update. This feature communicates only with Google Play services on your device and does not transmit personal data.
+4. In-App Updates
+The App uses the Google Play In-App Update API to check whether a newer version is available. This feature communicates exclusively with Google Play Services on your device and does not collect or transmit personal data to the developer.
 
-## Data Storage
-The App does not permanently store any personal or sensitive data. Exchange rates are cached locally on your device (to allow offline use) and are never transmitted to anyone other than the exchange-rate API request itself.
+5. Data Storage & Security
+The App does not permanently store any personal data on external servers. Exchange rates are cached locally on your device to support offline usage. 
 
-## Third-Party Services
-The App communicates with:
-- A public currency exchange-rate API, to fetch rates. No personal user data is sent in these requests.
-- Google AdMob, as described above.
+All network transmissions (exchange rate API requests and ad requests) are strictly encrypted in transit using standard HTTPS (TLS/SSL) protocols.
 
-## Children's Privacy
-The App does not knowingly collect personal information from children under 13. The App's own functionality collects no personal data; however, please note that Google AdMob may serve ads on this App, and Google's practices are governed by its own policies. If you believe a child has provided personal information through this App, please contact us using the details below.
+6. Third-Party Services
+The App communicates with the following third-party services:
+• A public exchange-rate API (to fetch current rate tables). No personal data is included in these requests.
+• Google AdMob (for advertising services as described above).
 
-## Security
-The App itself does not collect or transmit personal data beyond what's described above. Network communication is limited to fetching exchange rate data and serving ads through Google's SDK.
+7. Regional Privacy Rights (EEA, UK, and USA)
+If you reside in the European Economic Area (EEA), United Kingdom, or California, you have rights regarding your data under GDPR and CCPA. Where applicable, the App displays a consent dialog (User Messaging Platform) allowing you to control whether AdMob serves personalized or non-personalized advertisements.
 
-## Changes to This Privacy Policy
-This Privacy Policy may be updated from time to time. Any changes will be reflected on this page with an updated revision date.
+8. Children's Privacy
+The App is not directed toward children under the age of 13. The App itself does not collect personal data from children. AdMob ad serving is configured in compliance with Google's Families Policy and applicable privacy legislation.
 
-## Contact Us
-If you have any questions or concerns about this Privacy Policy, you may contact us at:
+9. Changes to This Privacy Policy
+We may update our Privacy Policy periodically. Any revisions will be published on this page with an updated "Last updated" date.
+
+10. Contact Us
+If you have questions or suggestions about this Privacy Policy, please contact us at:
 Email: developersupport@gmail.com
